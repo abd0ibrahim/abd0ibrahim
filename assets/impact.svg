@@ -28,14 +28,12 @@
   <g class="c c3">
     <rect class="card" x="486" y="2" width="226" height="146" rx="14"/>
     <text class="num" x="599" y="72" text-anchor="middle">+20%</text>
-    <text class="lbl" x="599" y="102" text-anchor="middle">user base growth</text>
-    <text class="lbl" x="599" y="122" text-anchor="middle">Move &amp; Earn · Vezeeta</text>
+    <text class="lbl" x="599" y="108" text-anchor="middle">user base growth</text>
   </g>
   <g class="c c4">
     <rect class="card" x="728" y="2" width="226" height="146" rx="14"/>
     <text class="num" x="841" y="72" text-anchor="middle">+30%</text>
-    <text class="lbl" x="841" y="102" text-anchor="middle">issues caught pre-release</text>
-    <text class="lbl" x="841" y="122" text-anchor="middle">AI-agent testing · Nawy</text>
+    <text class="lbl" x="841" y="108" text-anchor="middle">issues caught pre-release</text>
   </g>
   <g class="c c5">
     <rect class="card" x="970" y="2" width="228" height="146" rx="14"/>
