@@ -76,10 +76,19 @@ I care about apps that stay fast and stable under real-world load, about archite
   </tr>
 </table>
 
+<h4 align="center">Khoroga</h4>
 <p align="center">
   <img src="assets/khoroga-1.png" width="24%" alt="Khoroga screen">
   <img src="assets/khoroga-2.png" width="24%" alt="Khoroga screen">
   <img src="assets/khoroga-4.png" width="24%" alt="Khoroga screen">
+</p>
+
+<h4 align="center">Static</h4>
+<p align="center">
+  <img src="assets/static-01-home.png" width="24%" alt="Static home: lists in list or grid">
+  <img src="assets/static-06-bubbles.png" width="24%" alt="Static bubbles: link, resize and merge lists">
+  <img src="assets/static-10-board.png" width="24%" alt="Static board: kanban across all tasks">
+  <img src="assets/static-12-rewards.png" width="24%" alt="Static rewards: points, levels and streaks">
 </p>
 
 <sub>Source code for both apps is private. I'm happy to walk through the architecture, the sync engine or the backend in an interview.</sub>
