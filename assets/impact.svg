@@ -23,7 +23,7 @@
     <rect class="card" x="244" y="2" width="226" height="146" rx="14"/>
     <text class="num" x="357" y="72" text-anchor="middle">89→99%</text>
     <text class="lbl" x="357" y="102" text-anchor="middle">crash-free users</text>
-    <text class="lbl" x="357" y="122" text-anchor="middle">~2M users · Vezeeta</text>
+    <text class="lbl" x="357" y="122" text-anchor="middle">~2M users</text>
   </g>
   <g class="c c3">
     <rect class="card" x="486" y="2" width="226" height="146" rx="14"/>
